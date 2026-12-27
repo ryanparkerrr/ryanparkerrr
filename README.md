@@ -1,70 +1,50 @@
-<div align="center">
+# Ryan
 
-# 🗿 Hi there, I'm A-Mo-Ai (阿摩埃)
+**AI Inference & Systems Engineer · 3D & Animation Tooling**
 
-**Math-driven 3D/AI Architect | Taming TRELLIS & Automating Rigging Pipelines**
+[![GitHub](https://img.shields.io/badge/GitHub-@ryanparkerrr-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ryanparkerrr)
 
-[![X (Twitter) Follow](https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=X&logoColor=white)](https://x.com/amoai_3d)
-[![HuggingFace Spaces](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Spaces-FFD21E.svg?style=for-the-badge&logoColor=black)](https://huggingface.co/amoai)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](#)
-
-*“Bridging mathematical geometry with production-grade 3D AI pipelines.”*
-
-</div>
+Working on heterogeneous LLM inference and hardware-aware performance engineering. Building AI-assisted 3D and character animation pipelines on the side.
 
 ---
 
-### 🚀 About My Engineering Moat
+## Core Focus
 
-- 🔭 **Building in Public**: Currently architecting **`3D-AI-Refinery`** — a full-stack automated pipeline converting raw unstructured point clouds/images into production-ready, fully rigged GLB/FBX assets.
-- ⚡ **Performance Extreme**: Taming VRAM bottlenecks on consumer GPUs (RTX 4090 24G extreme optimization) and resolving CUDA/C++ operator compilation deadlocks.
-- 📐 **Mathematical Core**: Deeply exploring **SDF (Signed Distance Fields)**, **3DGS (3D Gaussian Splatting)**, and **Differential Geometry** in automated remeshing.
-- 📫 **Collaboration & Career**: DMs open on [X (@amoai_3d)](https://x.com/amoai_3d) for **Remote 3D/AI Architect Roles & B2B Consulting**.
+### LLM Inference & Heterogeneous Systems
+- Multi-backend inference optimization and profiling across **CUDA, Vulkan, Metal, SYCL, and CPU**
+- Roofline performance modeling, memory hierarchy analysis, and **MoE offloading** (`VRAM / DRAM / NVMe`)
+- Low-bit quantization, KV-cache management, and speculative decoding
 
----
-
-### 🛠️ Technical Radar
-
-#### AI & Deep Learning
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
-![CUDA](https://img.shields.io/badge/CUDA-11.8-%2376B900.svg?style=for-the-badge&logo=nvidia&logoColor=white)
-![Diffusers](https://img.shields.io/badge/Diffusers-HuggingFace-%23FFD21E.svg?style=for-the-badge&logo=huggingface&logoColor=black)
-![ONNX](https://img.shields.io/badge/ONNX-Runtime-%23005CED.svg?style=for-the-badge&logo=onnx&logoColor=white)
-
-#### 3D Graphics & Automation
-![Houdini](https://img.shields.io/badge/Houdini-Automation-%23FF4A00.svg?style=for-the-badge&logo=houdini&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-Python%20API-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white)
-![OpenGL](https://img.shields.io/badge/OpenGL-Shaders-%235586A4.svg?style=for-the-badge&logo=opengl&logoColor=white)
-![GLTF/GLB](https://img.shields.io/badge/glTF%20/%20GLB-Asset%20Specs-%235586A4.svg?style=for-the-badge)
-
-#### Languages & Architecture
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![LaTeX](https://img.shields.io/badge/LaTeX-Math%20Docs-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+### AI + 3D & Animation Pipelines
+- Multi-view geometry, automated rigging, and **BVH motion retargeting**
+- Automated 2D/3D game asset workflows (three-view character sheet to rigged four-direction sprite animation)
 
 ---
 
-### 📊 GitHub Engineering Metrics
+## Technical Stack
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ryanparkerrr&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38bdf8&icon_color=34d399" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ryanparkerrr&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=38bdf8" alt="Top Languages" />
-</div>
+**Systems & Inference**
 
-*(Note: Replace `username=ryanparkerrr` in the image links with your final handle like `amoai_3d` if you change your GitHub ID later).*
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
+![Vulkan](https://img.shields.io/badge/Vulkan-AC162C?style=flat-square&logo=vulkan&logoColor=white)
+![Metal](https://img.shields.io/badge/Metal-181717?style=flat-square&logo=apple&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+`llama.cpp` · `Nsight (nsys / ncu)` · `Roofline Modeling` · `Linux / macOS / Windows`
+
+**3D & Graphics**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![OpenGL](https://img.shields.io/badge/OpenGL-5586A4?style=flat-square&logo=opengl&logoColor=white)
+![Blender](https://img.shields.io/badge/Blender-F5792A?style=flat-square&logo=blender&logoColor=white)
+
+`OSMesa` · `glTF / GLB` · `BVH / Rigging` · `3DGS / SDF`
 
 ---
 
-### 🌟 Featured Architecture
+## Currently Exploring
 
-| Repository | Description | Live Demo |
-| :--- | :--- | :--- |
-| **`3D-AI-Refinery`** | Full-stack industrial pipeline converting single images to rigged GLB meshes using TRELLIS and automated remeshing. | [![Open in HF](https://img.shields.io/badge/Open_in_Spaces-🤗-FFD21E.svg?style=flat-square)](#) |
-| **`trellis-memory-optimizer`** | Custom VRAM memory pool allocation rewriting for TRELLIS, fitting heavy inference pipelines into 24G consumer GPUs. | [![Code Specs](https://img.shields.io/badge/Code-C++_/_CUDA-00599C.svg?style=flat-square)](#) |
-
-<div align="center">
-
-`AUTOMATING 3D WORKFLOWS | SDF · TRELLIS · RIGGING`
-
-</div>
+- Hardware-aware performance modeling and open-source LLM inference benchmarking on consumer GPUs and unified-memory platforms.
+- Packaging an automated character rigging and four-direction sprite animation pipeline for indie game workflows.
